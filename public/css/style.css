@@ -1,0 +1,520 @@
+
+/* =========================================
+   RESET DAN DASAR
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    background: linear-gradient(120deg, #0f172a, #1d4ed8);
+    color: white;
+    padding: 17px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, .15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar h2 {
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: .3px;
+}
+
+.logout {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 19px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.logout:hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* =========================================
+   WELCOME
+========================================= */
+
+.welcome {
+    background: linear-gradient(120deg, #1e40af, #3b82f6);
+    color: white;
+    padding: 32px;
+    border-radius: 17px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, .12);
+}
+
+.welcome h1 {
+    font-size: 27px;
+    font-weight: 750;
+    margin-bottom: 5px;
+}
+
+.welcome p {
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 22px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, .035);
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #0f172a;
+    font-weight: 750;
+    margin-bottom: 18px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.card strong {
+    color: #1e293b;
+}
+
+/* =========================================
+   INFORMASI SISWA
+========================================= */
+
+.student-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.student-info-item {
+    background: #f8fafc;
+    padding: 17px;
+    border-radius: 11px;
+    border: 1px solid #e8eef5;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.student-info-item small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.student-info-item strong {
+    color: #1e40af;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   STATUS ABSENSI
+========================================= */
+
+.attendance-status {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534 !important;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px !important;
+    font-weight: 650;
+}
+
+.attendance-closed {
+    display: inline-block;
+    background: #fee2e2;
+    color: #991b1b !important;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px !important;
+    font-weight: 650;
+}
+
+.photo-info {
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    color: #334155;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 17px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.photo-info strong {
+    color: #1d4ed8;
+}
+
+/* =========================================
+   KAMERA FOTO
+========================================= */
+
+.photo-video {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 13px;
+    background: #0f172a;
+    margin: 15px auto;
+    display: block;
+    border: 3px solid #e2e8f0;
+}
+
+.photo-preview {
+    display: none;
+    width: 100%;
+    max-width: 350px;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 13px;
+    margin: 15px auto;
+    border: 3px solid #dbeafe;
+    background: #f8fafc;
+}
+
+.photo-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 17px;
+}
+
+.photo-buttons button {
+    padding: 11px 19px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.btn-camera {
+    background: #2563eb;
+}
+
+.btn-camera:hover {
+    background: #1d4ed8;
+}
+
+.btn-capture {
+    background: #0f766e;
+}
+
+.btn-capture:hover {
+    background: #115e59;
+}
+
+.btn-retake {
+    background: #64748b;
+}
+
+.btn-retake:hover {
+    background: #475569;
+}
+
+.btn-send {
+    background: #16a34a;
+}
+
+.btn-send:hover {
+    background: #15803d;
+}
+
+.photo-message {
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================================
+   SCAN QR
+========================================= */
+
+.scan-card {
+    text-align: center;
+}
+
+.scan-card > p {
+    margin-bottom: 12px;
+}
+
+#reader {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    overflow: hidden;
+    padding: 10px;
+}
+
+#reader video {
+    border-radius: 9px;
+}
+
+#reader img {
+    max-width: 100%;
+}
+
+.scan-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.scan-buttons button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-weight: 650;
+    font-size: 13px;
+}
+
+.scan-buttons button:hover {
+    background: #1d4ed8;
+}
+
+.scan-buttons button.logout {
+    background: #ef4444;
+}
+
+#scanMessage {
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================================
+   RIWAYAT ABSENSI
+========================================= */
+
+.history-card {
+    overflow: hidden;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    font-size: 13px;
+}
+
+thead {
+    background: #eff6ff;
+}
+
+th {
+    color: #1e40af;
+    font-weight: 700;
+    text-align: left;
+    padding: 14px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #edf2f7;
+    color: #475569;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+    .student-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE HP
+========================================= */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 14px 18px;
+    }
+
+    .navbar h2 {
+        font-size: 17px;
+    }
+
+    .navbar .logout {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .welcome {
+        padding: 23px 20px;
+        border-radius: 13px;
+    }
+
+    .welcome h1 {
+        font-size: 21px;
+    }
+
+    .welcome p {
+        font-size: 12px;
+    }
+
+    .card {
+        padding: 19px 16px;
+        border-radius: 13px;
+        margin-bottom: 17px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+    .student-info {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .student-info-item {
+        padding: 13px 11px;
+    }
+
+    .student-info-item strong {
+        font-size: 13px;
+    }
+
+    .student-info-item small {
+        font-size: 11px;
+    }
+
+    .photo-buttons {
+        flex-direction: column;
+    }
+
+    .photo-buttons button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .scan-buttons {
+        flex-direction: column;
+    }
+
+    .scan-buttons button {
+        width: 100%;
+    }
+
+    #reader {
+        padding: 5px;
+    }
+
+    .photo-info {
+        font-size: 12px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 11px;
+    }
+}
+
+@media (max-width: 360px) {
+    .student-info {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 19px;
+    }
+}
